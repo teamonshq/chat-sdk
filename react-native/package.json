@@ -1,0 +1,14 @@
+{
+  "name": "@teamons/chat-react-native",
+  "version": "0.1.0",
+  "description": "Team Ons live chat for React Native and Expo apps",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "license": "UNLICENSED",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.72",
+    "react-native-webview": ">=13",
+    "@react-native-async-storage/async-storage": ">=1.17"
+  }
+}
